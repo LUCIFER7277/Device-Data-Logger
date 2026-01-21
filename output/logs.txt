@@ -1,0 +1,25 @@
+=== Packet Parsing Logs ===
+Packet #1 | Type=1 | Len=5 | Checksum=5B | Expected=5B | Valid=True
+Packet #2 | Type=1 | Len=6 | Checksum=97 | Expected=97 | Valid=True
+Packet #3 | Type=3 | Len=7 | Checksum=DC | Expected=DC | Valid=True
+Packet #4 | Type=2 | Len=7 | Checksum=CA | Expected=CA | Valid=True
+Packet #5 | Type=1 | Len=8 | Checksum=5D | Expected=5D | Valid=True
+Packet #6 | Type=3 | Len=6 | Checksum=1D | Expected=1D | Valid=True
+Packet #7 | Type=1 | Len=8 | Checksum=6C | Expected=6C | Valid=True
+Packet #8 | Type=3 | Len=10 | Checksum=85 | Expected=85 | Valid=True
+Packet #9 | Type=3 | Len=5 | Checksum=AC | Expected=AC | Valid=True
+Packet #10 | Type=2 | Len=7 | Checksum=FC | Expected=FC | Valid=True
+Packet #11 | Type=1 | Len=9 | Checksum=C8 | Expected=C8 | Valid=True
+Packet #12 | Type=1 | Len=6 | Checksum=4B | Expected=4B | Valid=True
+Packet #13 | Type=1 | Len=8 | Checksum=96 | Expected=96 | Valid=True
+Packet #14 | Type=1 | Len=8 | Checksum=1A | Expected=1A | Valid=True
+Packet #15 | Type=1 | Len=7 | Checksum=0D | Expected=0D | Valid=True
+Packet #16 | Type=1 | Len=6 | Checksum=78 | Expected=78 | Valid=True
+Packet #17 | Type=2 | Len=7 | Checksum=6C | Expected=6C | Valid=True
+Packet #18 | Type=3 | Len=5 | Checksum=D1 | Expected=D1 | Valid=True
+Packet #19 | Type=1 | Len=9 | Checksum=10 | Expected=10 | Valid=True
+Packet #20 | Type=2 | Len=9 | Checksum=67 | Expected=67 | Valid=True
+
+Total Packets: 20
+Valid Packets: 20
+Invalid Packets: 0
